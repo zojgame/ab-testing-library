@@ -1,0 +1,28 @@
+{
+  "name": "ab-testing-library",
+  "version": "0.1.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build --prefix ab-testing-lib && concurrently -n lib,frontend,backend,admin -c yellow,blue,green,magenta \"npm run dev --prefix ab-testing-lib\" \"npm run dev --prefix demo-app\" \"npm run start --prefix demo-app-backend\" \"npm run dev --prefix demo-app-admin-panel\"",
+    "frontend": "npm run dev --prefix demo-app",
+    "backend": "npm run start --prefix demo-app-backend",
+    "admin": "npm run dev --prefix demo-app-admin-panel",
+    "test": "npm run test --prefix ab-testing-lib",
+    "prepare": "husky"
+  },
+  "author": "",
+  "license": "ISC",
+  "private": false,
+  "workspaces": [
+    "ab-testing-lib",
+    "demo-app",
+    "demo-app-backend",
+    "demo-app-admin-panel"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7"
+  }
+}
