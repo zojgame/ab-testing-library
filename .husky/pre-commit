@@ -1,0 +1,1 @@
+cd ab-testing-lib && npx lint-staged && npx vitest run --passWithNoTests
