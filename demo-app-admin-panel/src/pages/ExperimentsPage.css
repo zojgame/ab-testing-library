@@ -1,0 +1,248 @@
+.experiments-page {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.header-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #71717a;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ef4444;
+}
+
+.status-dot--connected {
+  background: #22c55e;
+}
+
+.status-text {
+  font-size: 0.8rem;
+}
+
+.page-description {
+  margin: 0 0 1.5rem;
+  font-size: 0.875rem;
+  color: #a1a1aa;
+}
+
+.experiments-toolbar {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.btn-secondary {
+  background: #27272a;
+  color: #e4e4e7;
+  border: 1px solid #3f3f46;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #3f3f46;
+}
+
+.section-title {
+  margin: 2rem 0 1rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #a1a1aa;
+}
+
+.experiment-card--flag {
+  border-color: #065f46;
+}
+
+.experiment-key--flag {
+  color: #34d399;
+}
+
+.experiments-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.experiment-card {
+  background: #18181b;
+  border: 1px solid #27272a;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.experiment-card--edit {
+  border-color: #3b82f6;
+}
+
+.card-title {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #a1a1aa;
+}
+
+.experiment-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.experiment-main {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.experiment-key {
+  font-weight: 500;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+.experiment-status {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  background: #27272a;
+  color: #a1a1aa;
+}
+
+.experiment-status--active {
+  background: #166534;
+  color: #bbf7d0;
+}
+
+.experiment-status--disabled {
+  background: #4b5563;
+  color: #e5e7eb;
+}
+
+.experiment-variants {
+  font-size: 0.875rem;
+  color: #a1a1aa;
+}
+
+.experiment-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.field span {
+  font-size: 0.8125rem;
+  color: #a1a1aa;
+}
+
+.field-input,
+.field-select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #3f3f46;
+  border-radius: 6px;
+  background: #09090b;
+  color: #e4e4e7;
+  font-size: 0.875rem;
+}
+
+.field-input:focus,
+.field-select:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.field-row {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.field-row .field-select {
+  width: 130px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #a1a1aa;
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: #27272a;
+  color: #e4e4e7;
+}
+
+.btn-danger:hover:not(:disabled) {
+  color: #f97316;
+}
+
+.empty-state {
+  margin: 2rem 0;
+  text-align: center;
+  color: #71717a;
+  font-size: 0.875rem;
+}
+
